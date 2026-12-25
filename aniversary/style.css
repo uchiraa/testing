@@ -1,0 +1,293 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #610c14;
+    color: #fce7f3;
+    overflow-x: hidden;
+}
+
+.romantic-font {
+    font-family: 'Great Vibes', cursive;
+}
+
+.fade-in {
+    animation: fadeIn 0.8s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.pulse-slow {
+    animation: pulse 3s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+.ballet-font {
+    font-family: 'Ballet', cursive;
+}
+/* ===== Mobile / Phone Responsive ===== */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+}
+
+/* Keep every screen inside the phone width */
+#screen-envelope,
+#screen-menu,
+#screen-message,
+#screen-memories,
+#screen-flowers,
+#screen-song {
+    width: min(100%, 1000px);
+    max-width: 100%;
+}
+
+/* Envelope */
+#screen-envelope {
+    padding: 16px;
+}
+
+#envelope-btn {
+    width: min(320px, 88vw) !important;
+    max-width: 100%;
+}
+
+/* Prevent text from causing horizontal scrolling */
+p,
+h1,
+h2,
+h3,
+button,
+div {
+    overflow-wrap: anywhere;
+}
+
+/* Mobile menu */
+#screen-menu .grid {
+    width: 100%;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+/* Content cards */
+#screen-message,
+#screen-memories,
+#screen-flowers,
+#screen-song {
+    margin: 12px auto !important;
+    padding: 20px !important;
+}
+
+/* Images */
+#screen-memories img {
+    max-width: 100%;
+}
+
+/* YouTube video */
+#screen-song iframe {
+    width: 100%;
+    height: 100%;
+}
+
+/* =========================
+   PHONE
+   ========================= */
+@media (max-width: 640px) {
+
+    body {
+        padding: 12px !important;
+        justify-content: flex-start !important;
+        padding-top: 28px !important;
+    }
+
+    #screen-envelope {
+        padding: 8px;
+        min-height: calc(100vh - 40px);
+    }
+
+    /* Title */
+    #screen-envelope h1 {
+        font-size: 2.5rem !important;
+        line-height: 1.15;
+        margin-bottom: 28px !important;
+    }
+
+    /* Envelope */
+    #envelope-btn {
+        width: min(290px, 84vw) !important;
+        padding: 18px !important;
+    }
+
+    /* Page titles */
+    #screen-menu h2,
+    #screen-message h2,
+    #screen-memories h2,
+    #screen-flowers h2,
+    #screen-song h2 {
+        font-size: 2.25rem !important;
+        line-height: 1.15;
+    }
+
+    #screen-menu h2 {
+        margin-bottom: 28px !important;
+    }
+
+    /* Menu cards → one column */
+    #screen-menu .grid {
+        grid-template-columns: 1fr !important;
+        gap: 14px !important;
+    }
+
+    #screen-menu .grid > div {
+        padding: 18px !important;
+        min-height: 120px;
+    }
+
+    #screen-menu .grid > div .text-5xl {
+        font-size: 2.5rem !important;
+        margin-bottom: 8px !important;
+    }
+
+    #screen-menu .grid > div h3 {
+        font-size: 1.8rem !important;
+    }
+
+    /* Song button */
+    #screen-menu button {
+        max-width: 100%;
+        padding: 12px 18px !important;
+        font-size: 14px;
+    }
+
+    /* Main content cards */
+    #screen-message,
+    #screen-memories,
+    #screen-flowers,
+    #screen-song {
+        width: 100%;
+        padding: 18px !important;
+        border-radius: 20px !important;
+    }
+
+    /* Message scroll */
+    #screen-message .max-h-\[60vh\] {
+        max-height: 58vh;
+        padding-right: 4px;
+    }
+
+    /* Text */
+    #screen-message p,
+    #screen-memories p,
+    #screen-flowers p {
+        font-size: 14px !important;
+        line-height: 1.7 !important;
+    }
+
+    /* Memories photos */
+    #screen-memories .flex-col.sm\:flex-row {
+        flex-direction: column !important;
+        gap: 18px !important;
+    }
+
+    #screen-memories .w-48 {
+        width: min(220px, 75vw) !important;
+    }
+
+    #screen-memories img {
+        height: 170px !important;
+    }
+
+    /* Flowers */
+    #screen-flowers .text-6xl {
+        font-size: 4rem !important;
+    }
+
+    #screen-flowers .flex-col.sm\:flex-row {
+        gap: 14px !important;
+    }
+
+    #screen-flowers button {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* YouTube */
+    #screen-song .aspect-video {
+        border-radius: 12px;
+    }
+
+    /* Finale text */
+    #screen-song .ballet-font {
+        font-size: 2.2rem !important;
+        line-height: 1.2;
+    }
+
+    #screen-song .flex {
+        flex-wrap: wrap;
+    }
+
+    #screen-song button {
+        width: 100%;
+    }
+
+    /* Floating hearts */
+    #floating-hearts {
+        position: fixed !important;
+        inset: 0 !important;
+        z-index: 0 !important;
+    }
+}
+
+
+/* =========================
+   VERY SMALL PHONE
+   320px - 380px
+   ========================= */
+@media (max-width: 380px) {
+
+    body {
+        padding: 8px !important;
+    }
+
+    #screen-envelope h1 {
+        font-size: 2.1rem !important;
+    }
+
+    #envelope-btn {
+        width: 92vw !important;
+    }
+
+    #screen-menu h2,
+    #screen-message h2,
+    #screen-memories h2,
+    #screen-flowers h2,
+    #screen-song h2 {
+        font-size: 1.95rem !important;
+    }
+
+    #screen-message,
+    #screen-memories,
+    #screen-flowers,
+    #screen-song {
+        padding: 14px !important;
+    }
+
+    #screen-song .ballet-font {
+        font-size: 1.8rem !important;
+    }
+}
